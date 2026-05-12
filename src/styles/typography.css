@@ -1,0 +1,17 @@
+@layer utilities {
+	.text-ink {
+		/* Mimics the slight bleed of dye on cloth */
+		text-shadow: 0 0 1px rgba(10, 17, 40, 0.2);
+		-webkit-font-smoothing: antialiased;
+	}
+  
+	.kerning-luxury {
+		letter-spacing: -0.02em;
+	}
+
+	.vertical-serif {
+		writing-mode: vertical-rl;
+		text-orientation: upright;
+		font-family: var(--font-serif);
+	}
+}
